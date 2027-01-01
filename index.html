@@ -1,0 +1,425 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benign Prostatic Hyperplasia — Urology Mini-Course</title>
+<style>
+:root{--ink:#1c2333;--mut:#5b6472;--bg:#f6f7fa;--line:#e3e7ee;--amber:#fff6e0;--amberb:#f0d9a0;--blue:#eef5ff;--blueb:#2f6fed;--red:#fdecec;--redb:#d64545;--acc:#0e7c66;--card:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+.topbar{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line);height:53px;display:flex;align-items:center}
+.wrap{max-width:1120px;margin:auto;display:flex;align-items:center;gap:12px;padding:0 16px;width:100%}
+.brand{font-weight:800;font-size:16px}.brand small{display:block;font-weight:500;color:var(--mut);font-size:12px;line-height:1.2}
+.printbtn{margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font-size:13px;cursor:pointer;white-space:nowrap}
+.chips{display:none!important;position:sticky!important;top:53px!important;z-index:99!important;background:rgba(255,255,255,0.98)!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;border-bottom:1px solid var(--line)!important;overflow-x:auto!important;white-space:nowrap!important;padding:10px 12px!important;margin:0!important;width:100%!important;-webkit-overflow-scrolling:touch!important}
+.chips::-webkit-scrollbar{display:none!important}
+.chips a{display:inline-block!important;padding:8px 16px!important;border:1px solid var(--line)!important;border-radius:999px!important;font-size:14px!important;color:var(--ink)!important;text-decoration:none!important;margin-right:8px!important;background:#fff!important}
+.layout{max-width:1120px;margin:auto;display:grid;grid-template-columns:230px 1fr;gap:32px;padding:24px 16px}
+aside.map{position:sticky;top:70px;align-self:start;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.map .mod{font-weight:700;margin-top:10px;color:var(--ink)}.map .mod:first-child{margin-top:0}
+.map a{display:block;padding:3px 8px;color:var(--mut);text-decoration:none;border-left:2px solid transparent;border-radius:4px}
+.map a:hover{color:var(--acc);background:#f0faf7}
+main{min-width:0}
+.mhead{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:10px;padding:16px 20px;margin:0 0 8px}
+.mhead .num{letter-spacing:.14em;font-size:12px;color:var(--acc);font-weight:800}
+.mhead h2{margin:4px 0 2px;font-size:26px}.mhead p{margin:0;color:var(--mut);font-size:14px}
+section{scroll-margin-top:120px;margin:26px 0}
+h3.sec{font-size:20px;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.hook{background:var(--amber);border:1px solid var(--amberb);border-radius:10px;padding:14px 16px;margin:12px 0}
+.talk{background:var(--blue);border-left:4px solid var(--blueb);border-radius:0 10px 10px 0;padding:14px 18px;margin:12px 0}
+.talk p{margin:0 0 10px}.talk p:last-child{margin:0}
+.miss{background:var(--red);border-left:4px solid var(--redb);padding:10px 14px;border-radius:0 8px 8px 0;font-weight:600;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f0f3f8}tr:nth-child(even) td{background:#fafbfd}
+ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
+.refnote{background:#f0faf7;border:1px dashed var(--acc);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:15px}
+.testbtn{display:block;text-align:center;background:var(--acc);color:#fff;padding:14px;border-radius:10px;text-decoration:none;font-weight:700;margin:18px 0;border:none;cursor:pointer;width:100%;font-size:16px}
+.testbtn:hover{filter:brightness(1.1)}
+.testnote{text-align:center;color:var(--mut);font-size:13px;margin:-12px 0 18px}
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr;padding-top:0}
+  aside.map{display:none}
+  .chips{display:block!important}
+  section{scroll-margin-top:130px}
+  .brand small{display:none}
+}
+@media print{
+  .topbar,.chips,.testbtn,.navrow,.printbtn{display:none!important}
+  #test-overlay{display:none!important}
+  body{background:#fff}
+  .hook,.talk,.miss{background:#fff;border:1px solid #bbb}
+  .layout{display:block!important;padding:0!important}
+  aside.map{display:block!important;position:static!important;break-after:page;page-break-after:always;border:1px solid #bbb;margin:0 0 16px;padding:12px 16px;font-size:13px}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="topbar"><div class="wrap">
+<div class="brand">BPH Urology Mini-Course<small>Benign Prostatic Hyperplasia · Practical General Urology for Medical Students</small></div>
+<button class="printbtn" onclick="window.print()">Print / PDF</button>
+</div></div>
+
+<div class="chips">
+<a href="#top">Home</a><a href="#m1">M1 Foundations</a>
+</div>
+
+<div class="layout">
+<aside class="map">
+<div class="mod"><a href="#m1">Module 1 · Foundations, Anatomy &amp; Pathophysiology</a></div>
+<a href="#m1-definition">1. What is BPH</a>
+<a href="#m1-anatomy">2. Prostate Anatomy &amp; Zones</a>
+<a href="#m1-tissue">3. Tissue Components</a>
+<a href="#m1-hormones">4. Hormonal Mechanisms</a>
+<a href="#m1-risk">5. Age &amp; Risk Factors</a>
+<a href="#m1-luts">6. BPH, Obstruction &amp; LUTS</a>
+<div class="mod" style="color:var(--mut);font-weight:500;margin-top:14px">Modules 2–6 will follow</div>
+</aside>
+
+<main>
+
+<div class="mhead" id="m1"><div class="num">MODULE 1</div><h2>Foundations, Anatomy, and Pathophysiology</h2><p>Definition · Prostatic zones · Tissue composition · 5-alpha-reductase and DHT · Obstruction vs LUTS</p></div>
+
+<section id="m1-definition">
+<h3 class="sec">1. What is BPH</h3>
+<div class="hook">Benign prostatic hyperplasia (BPH) is a non-cancerous increase in the number of prostate cells. It is a histological diagnosis: hyperplasia means an increase in cell number, not merely enlargement of existing cells.</div>
+<div class="talk">
+<p>The older term prostatic adenoma is no longer preferred because BPH is a nodular hyperplastic process involving glandular and stromal tissue. Two practical rules must be remembered from the start: BPH is not prostate cancer, and a large prostate does not always cause symptoms or obstruction.</p>
+<p>A small prostate with high smooth muscle tone can cause severe symptoms, while a very large prostate may cause no symptoms at all.</p>
+</div>
+<div class="miss">DON'T MISS THIS: BPH is not cancer. A large prostate does not always cause obstruction, and lower urinary tract symptoms are not automatically caused by BPH.</div>
+</section>
+
+<section id="m1-anatomy">
+<h3 class="sec">2. Prostate Anatomy and Zones</h3>
+<div class="talk">
+<p>The prostate surrounds the proximal urethra below the bladder neck. In clinical and embryological teaching, several zones are distinguished. The transition zone surrounds the urethra and is the main site of origin of BPH. The peripheral zone forms the posterior and lateral part of the gland and is the most common site of prostate cancer. The central zone surrounds the ejaculatory ducts.</p>
+<p>This anatomical difference explains why BPH causes early urinary symptoms by compressing the urethra, while peripheral zone cancer often remains silent until it is advanced or detected by PSA and imaging. On digital rectal examination, a peripheral zone nodule may be felt, whereas transition zone BPH mainly increases overall gland size.</p>
+</div>
+<table>
+<tr><th>Zone</th><th>Anatomical position</th><th>Main clinical association</th></tr>
+<tr><td>Transition zone</td><td>Surrounds the proximal urethra</td><td>BPH (nodular hyperplasia)</td></tr>
+<tr><td>Peripheral zone</td><td>Posterior and lateral gland</td><td>Prostate cancer, palpable nodules on DRE</td></tr>
+<tr><td>Central zone</td><td>Surrounds ejaculatory ducts</td><td>Less common site of carcinoma</td></tr>
+</table>
+<div class="miss">DON'T MISS THIS: BPH usually arises in the transition zone; prostate cancer most often arises in the peripheral zone.</div>
+</section>
+
+<section id="m1-tissue">
+<h3 class="sec">3. Tissue Components of the Prostate</h3>
+<div class="talk">
+<p>The prostate contains glandular epithelium, which produces prostatic fluid, and stroma, which includes smooth muscle and connective tissue. The stroma is not passive support: smooth muscle tone contributes to the dynamic component of obstruction, and stromal-epithelial interactions drive growth.</p>
+<p>Nodular hyperplasia may be predominantly glandular, predominantly stromal, or mixed. Different histological types of nodules often coexist within the same prostate.</p>
+</div>
+<div class="miss">DON'T MISS THIS: BPH involves both glandular and stromal proliferation, including smooth muscle.</div>
+</section>
+
+<section id="m1-hormones">
+<h3 class="sec">4. Hormonal and Molecular Mechanisms</h3>
+<div class="hook">Testosterone enters prostate cells and is converted by the enzyme 5-alpha-reductase, mainly type 2, into dihydrotestosterone (DHT). DHT is a much more potent androgen than testosterone for prostate growth.</div>
+<div class="talk">
+<p>Intraprostatic DHT concentration in BPH tissue is about five times higher than in normal prostate tissue, and in the transition zone it is two to three times higher than in other zones.</p>
+<p>Androgens alone are not sufficient to produce the full picture of BPH; estrogens also play a role through stromal-epithelial interactions and receptor signaling. Prostate tissue also expresses receptors for progesterone, glucocorticoids, growth hormone, and insulin. Growth factors, chronic tissue inflammation, oxidative stress, tissue hypoxia, and congestion shift the balance between cell proliferation and apoptosis toward proliferation and nodule formation.</p>
+</div>
+<ul class="ref">
+<li><b>Enzyme:</b> 5-alpha-reductase converts testosterone to DHT.</li>
+<li><b>DHT:</b> principal intraprostatic androgen driving hyperplasia.</li>
+<li><b>Estrogens and receptors:</b> modulate stromal-epithelial interactions alongside androgens.</li>
+<li><b>Tissue factors:</b> chronic inflammation, oxidative stress, hypoxia, and congestion favor nodule growth.</li>
+</ul>
+</section>
+
+<section id="m1-risk">
+<h3 class="sec">5. Age, Testicular Function, and Modifying Factors</h3>
+<div class="talk">
+<p>Age is the main background risk factor. An intact hormonal axis is required: men castrated before puberty do not develop BPH. Genetic factors, metabolic syndrome, obesity, and type 2 diabetes influence progression and symptom burden.</p>
+<p>Chronic inflammation is common in BPH tissue and may contribute to symptom progression and acute urinary retention. However, enlargement of the prostate alone is often insufficient for clinically significant obstruction; additional factors such as inflammation, circulatory disturbance, and congestion participate in progression.</p>
+</div>
+<div class="miss">DON'T MISS THIS: Age and hormonal status are key risk factors; men castrated before puberty do not develop BPH.</div>
+</section>
+
+<section id="m1-luts">
+<h3 class="sec">6. BPH, Obstruction, and Lower Urinary Tract Symptoms</h3>
+<div class="talk">
+<p>BPH is the hyperplastic process. Benign prostatic obstruction (BPO) is a specific form of bladder outlet obstruction caused by BPH. Bladder outlet obstruction (BOO) is a urodynamic diagnosis defined by high detrusor pressure combined with low urinary flow. Lower urinary tract symptoms (LUTS) are what the patient reports; they can be caused by BPH, detrusor overactivity, detrusor underactivity, urethral stricture, urinary infection, prostate cancer, or neurological disease.</p>
+<p>Obstruction has two components: static obstruction from enlarged tissue narrowing the urethra, and dynamic obstruction from smooth muscle tone in the prostate stroma, bladder neck, and urethra. This is why alpha-blockers can rapidly improve symptoms without shrinking the gland.</p>
+</div>
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>BPH</td><td>Benign nodular hyperplasia of glandular and stromal tissue</td></tr>
+<tr><td>BPO</td><td>Bladder outlet obstruction specifically caused by benign prostatic enlargement</td></tr>
+<tr><td>BOO</td><td>Urodynamic diagnosis: high detrusor pressure with low flow</td></tr>
+<tr><td>LUTS</td><td>Patient-reported urinary symptoms with multiple possible causes</td></tr>
+</table>
+<div class="miss">DON'T MISS THIS: LUTS are a clinical syndrome and require assessment to identify the cause; they do not prove BPH or obstruction.</div>
+</section>
+
+<div style="display:flex;gap:12px;margin:18px 0">
+  <button class="testbtn" onclick="openTest(event,'practice',1)" style="flex:1">Take Practice Test 1</button>
+  <button class="testbtn" onclick="openTest(event,'exam',1)" style="flex:1;background:#d64545">Exam Mode M1 (10 Q, 15 min)</button>
+</div>
+<div class="testnote">Open book · answers and explanations shown after submission in Practice mode</div>
+
+<section id="summary">
+<h3 class="sec">Key Take-Home Points</h3>
+<ol class="ref">
+<li>BPH is a benign nodular hyperplasia of glandular and stromal tissue.</li>
+<li>BPH arises in the transition zone; prostate cancer most often arises in the peripheral zone.</li>
+<li>Testosterone is converted to DHT by 5-alpha-reductase; DHT drives prostate growth.</li>
+<li>Obstruction has a static (tissue bulk) and a dynamic (smooth muscle tone) component.</li>
+<li>LUTS are a clinical syndrome and require assessment to identify the cause.</li>
+</ol>
+</section>
+
+<footer style="margin-top:60px;padding:40px 20px;background:#1c2333;color:#fff;text-align:center;border-radius:10px 10px 0 0;font-size:14px;line-height:1.7">
+<div style="font-weight:700;font-size:16px;margin-bottom:8px">Benign Prostatic Hyperplasia — Educational Mini-Course</div>
+<div style="color:#7a8494;max-width:700px;margin:0 auto 16px">Educational purposes only. This material summarises guideline-based principles and is not a prescribing reference.</div>
+<div style="color:#5b6472;font-size:13px">Omsk State Medical University<br>Department of Surgical Diseases and Urology, CME</div>
+</footer>
+
+</main>
+</div>
+
+<div id="test-overlay" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(28,35,51,0.9);z-index:9999;overflow-y:auto;padding:20px">
+  <div style="max-width:700px;margin:40px auto;background:#fff;border-radius:12px;padding:32px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.3)">
+    <button onclick="closeTest()" style="position:absolute;top:16px;right:16px;background:none;border:none;font-size:24px;cursor:pointer;color:#5b6472">×</button>
+    <h2 id="test-title" style="margin:0 0 8px;font-size:22px;color:#1c2333">Practice Test 1</h2>
+    <div id="test-timer" style="font-size:18px;font-weight:700;color:#d64545;margin-bottom:20px;display:none">15:00</div>
+    <div id="test-content"></div>
+
+    <button id="test-submit" onclick="submitTest()" style="width:100%;padding:14px;background:#0e7c66;color:#fff;border:none;border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;margin-top:24px;display:none">Submit Answers</button>
+
+    <div id="send-block" style="display:none;margin-top:20px;padding:16px;border:1px solid #e3e7ee;border-radius:10px;background:#f6f7fa">
+      <label style="display:block;font-weight:700;margin-bottom:6px">Student name</label>
+      <input id="student-name-input" type="text" placeholder="e.g. Ivanov I." style="width:100%;padding:10px;border:1px solid #e3e7ee;border-radius:8px;font-size:15px;margin-bottom:12px">
+      <label style="display:block;font-weight:700;margin-bottom:6px">Group</label>
+      <input id="student-group-input" type="text" placeholder="e.g. MBBS 2024-B" style="width:100%;padding:10px;border:1px solid #e3e7ee;border-radius:8px;font-size:15px">
+      <button id="yandex-submit-btn" onclick="sendToYandex()" style="width:100%;padding:12px;background:#2f6fed;color:#fff;border:none;border-radius:8px;font-weight:700;margin-top:12px;cursor:pointer">Send result to teacher</button>
+      <div id="send-status" style="margin-top:10px;font-size:14px"></div>
+    </div>
+
+    <button id="test-restart" onclick="closeTest()" style="width:100%;padding:14px;background:#fff;color:#0e7c66;border:2px solid #0e7c66;border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;margin-top:12px;display:none">Close &amp; Return to Lecture</button>
+  </div>
+</div>
+
+<script>
+const M1_BANK = [
+  {bank:1, q:"Benign prostatic hyperplasia is best defined as:", o:["A malignant proliferation of peripheral zone cells","A non-cancerous increase in the number of prostate cells","Hypertrophy of existing cells without hyperplasia","Inflammation of the prostatic stroma only"], a:1, e:"BPH is a non-cancerous nodular hyperplasia involving glandular and stromal cells; it is not hypertrophy and not cancer.", l:"#m1-definition", lt:"What is BPH"},
+  {bank:2, q:"In which prostatic zone does BPH usually arise?", o:["Peripheral zone","Central zone","Transition zone","Anterior fibromuscular stroma only"], a:2, e:"BPH usually begins in the transition and periurethral zones surrounding the urethra.", l:"#m1-anatomy", lt:"Prostate anatomy and zones"},
+  {bank:3, q:"Prostate cancer most commonly arises in:", o:["Transition zone","Peripheral zone","Urethral mucosa","Seminal vesicles"], a:1, e:"The peripheral zone is the most common site of prostate adenocarcinoma.", l:"#m1-anatomy", lt:"Prostate anatomy and zones"},
+  {bank:4, q:"Which enzyme converts testosterone to dihydrotestosterone?", o:["Aromatase","5-alpha-reductase","17-beta-hydroxysteroid dehydrogenase","Phosphodiesterase 5"], a:1, e:"5-alpha-reductase converts testosterone to DHT, mainly in prostate tissue.", l:"#m1-hormones", lt:"Hormonal mechanisms"},
+  {bank:5, q:"Which statement about a large prostate is correct?", o:["A large prostate always causes severe obstruction","A large prostate may be asymptomatic and does not necessarily cause obstruction","Prostate size alone determines the need for surgery","A large prostate excludes BPH"], a:1, e:"Prostate size correlates poorly with symptom severity and obstruction; small glands with high tone may cause severe symptoms.", l:"#m1-definition", lt:"What is BPH"},
+  {bank:6, q:"Which tissue components take part in BPH?", o:["Only glandular epithelium","Only smooth muscle","Glandular epithelium and stroma, including smooth muscle","Only peripheral zone ducts"], a:2, e:"BPH involves both glandular and stromal proliferation; nodules may be glandular, stromal, or mixed.", l:"#m1-tissue", lt:"Tissue components"},
+  {bank:7, q:"Bladder outlet obstruction is best confirmed by:", o:["Digital rectal examination alone","Prostate volume on ultrasound alone","Pressure-flow urodynamic study","Serum PSA alone"], a:2, e:"BOO is a urodynamic diagnosis based on high detrusor pressure with low flow.", l:"#m1-luts", lt:"BPH, obstruction and LUTS"},
+  {bank:8, q:"What does the dynamic component of bladder outlet obstruction depend on?", o:["Smooth muscle tone in the prostate and bladder neck","Peripheral zone cancer only","Bladder stone volume","Serum creatinine level"], a:0, e:"The dynamic component is due to smooth muscle contraction in the prostate stroma and bladder neck.", l:"#m1-luts", lt:"BPH, obstruction and LUTS"},
+  {bank:9, q:"Which factor is required for BPH to develop?", o:["Absence of testes before puberty","Intact testicular and hormonal function with aging","Chronic renal failure only","Recurrent urinary infection only"], a:1, e:"Men castrated before puberty do not develop BPH; age and hormonal status are key risk factors.", l:"#m1-risk", lt:"Age and risk factors"},
+  {bank:10, q:"Intraprostatic DHT concentration in BPH tissue is approximately:", o:["Equal to normal tissue","Five times higher than normal tissue","Twenty times lower than normal tissue","Independent of prostate growth"], a:1, e:"Intraprostatic DHT is about five times higher in BPH tissue than in normal prostate tissue.", l:"#m1-hormones", lt:"Hormonal mechanisms"},
+  {bank:11, q:"Which statement about lower urinary tract symptoms is correct?", o:["All LUTS are caused by BPH","LUTS can be caused by BPH, detrusor overactivity, underactivity, stricture, infection, or cancer","LUTS always correlate with prostate volume","LUTS require surgery in every case"], a:1, e:"LUTS are non-specific and require history, examination, and appropriate investigations to identify the cause.", l:"#m1-luts", lt:"BPH, obstruction and LUTS"},
+  {bank:12, q:"Benign prostatic obstruction (BPO) is:", o:["Any lower urinary tract symptom in an older man","A form of bladder outlet obstruction caused by benign prostatic enlargement","A synonym for prostate cancer","A urodynamic syndrome without obstruction"], a:1, e:"BPO is a specific form of BOO in which the cause is benign prostatic hyperplasia or enlargement.", l:"#m1-luts", lt:"BPH, obstruction and LUTS"},
+  {bank:13, q:"Why can alpha-blockers improve symptoms rapidly before prostate volume changes?", o:["They remove glandular tissue immediately","They relax smooth muscle and reduce the dynamic component of obstruction","They cure peripheral zone cancer","They increase DHT production"], a:1, e:"Alpha-blockers relax smooth muscle in the prostate stroma and bladder neck, lowering resistance to flow.", l:"#m1-luts", lt:"BPH, obstruction and LUTS"},
+  {bank:14, q:"Which factors contribute to shift from balanced cell turnover to proliferation in BPH?", o:["Growth factors, chronic inflammation, oxidative stress, and stromal-epithelial interactions","Only acute bacterial infection","Only urinary calculi","Only low fluid intake"], a:0, e:"Multiple molecular and tissue factors shift the balance between proliferation and apoptosis toward nodule formation.", l:"#m1-risk", lt:"Age and risk factors"},
+  {bank:15, q:"Which statement best summarizes the relationship between BPH and obstruction?", o:["BPH and obstruction are identical terms","BPH may be present without obstruction; obstruction has static and dynamic components","Obstruction occurs only when the prostate exceeds 100 mL","Obstruction occurs only in peripheral zone cancer"], a:1, e:"Enlarged tissue alone is not enough in every patient; smooth muscle tone, inflammation, and detrusor function also matter.", l:"#m1-luts", lt:"BPH, obstruction and LUTS"}
+];
+
+let currentMode = 'practice';
+let currentModule = 1;
+let examQuestions = [];
+let userAnswers = {};
+let timerInterval = null;
+let timeLeft = 900;
+let submitted = false;
+let lastScore = 0, lastTotal = 0;
+
+function shuffleArray(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function openTest(evt, mode, moduleNum) {
+  if (evt) evt.preventDefault();
+  currentMode = mode;
+  currentModule = moduleNum || 1;
+  userAnswers = {};
+  submitted = false;
+  clearInterval(timerInterval);
+  timerInterval = null;
+
+  document.getElementById('test-overlay').style.display = 'block';
+  document.body.style.overflow = 'hidden';
+  document.getElementById('send-block').style.display = 'none';
+  document.getElementById('send-status').textContent = '';
+  document.getElementById('test-restart').style.display = 'none';
+  const ybtn = document.getElementById('yandex-submit-btn');
+  ybtn.disabled = false;
+  ybtn.textContent = 'Send result to teacher';
+
+  if (mode === 'exam') {
+    examQuestions = shuffleArray([...M1_BANK]).slice(0, 10);
+    document.getElementById('test-title').textContent = 'Exam Mode M1 — 10 Random Questions';
+    document.getElementById('test-timer').style.display = 'block';
+    timeLeft = 900;
+    updateTimer();
+    timerInterval = setInterval(() => {
+      timeLeft--;
+      updateTimer();
+      if (timeLeft <= 0) submitTest();
+    }, 1000);
+  } else {
+    examQuestions = [...M1_BANK];
+    document.getElementById('test-title').textContent = 'Practice Test 1 — Foundations';
+    document.getElementById('test-timer').style.display = 'none';
+  }
+
+  renderQuestions();
+  document.getElementById('test-submit').style.display = 'block';
+}
+
+function updateTimer() {
+  const m = Math.floor(timeLeft / 60).toString().padStart(2, '0');
+  const s = (timeLeft % 60).toString().padStart(2, '0');
+  document.getElementById('test-timer').textContent = 'Time: ' + m + ':' + s;
+}
+
+function renderQuestions() {
+  let html = '';
+  examQuestions.forEach((q, idx) => {
+    html += `<div style="margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid #e3e7ee">
+      <p style="font-weight:700;margin:0 0 12px;font-size:16px">${idx + 1}. ${q.q}</p>`;
+    q.o.forEach((opt, oi) => {
+      const checked = userAnswers[idx] === oi ? 'checked' : '';
+      html += `<label style="display:flex;align-items:flex-start;gap:10px;padding:10px;border-radius:8px;margin-bottom:6px;cursor:pointer;background:#f6f7fa;">
+        <input type="radio" name="q${idx}" value="${oi}" ${checked} onchange="userAnswers[${idx}]=${oi};" style="margin-top:4px"><span>${opt}</span></label>`;
+    });
+    html += '</div>';
+  });
+  document.getElementById('test-content').innerHTML = html;
+}
+
+function goToSection(id) {
+  closeTest();
+  setTimeout(() => {
+    const el = document.querySelector(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, 100);
+}
+
+function submitTest() {
+  if (submitted) return;
+  submitted = true;
+  clearInterval(timerInterval);
+  timerInterval = null;
+
+  const total = examQuestions.length;
+  let score = 0;
+  examQuestions.forEach((q, idx) => {
+    if (userAnswers[idx] === q.a) score++;
+  });
+  lastScore = score;
+  lastTotal = total;
+
+  if (currentMode === 'exam') {
+    const html = `<div style="padding:24px;border-radius:10px;background:#f0faf7;border:1px solid #0e7c66;text-align:center">
+      <div style="font-size:22px;font-weight:800;margin-bottom:8px">Exam submitted</div>
+      <div style="color:#5b6472">Answers are hidden. Enter your name and group below and send the result to your teacher.</div>
+    </div>`;
+    document.getElementById('test-content').innerHTML = html;
+  } else {
+    const pct = total ? Math.round(score / total * 100) : 0;
+    let html = `<div style="padding:16px;border-radius:10px;background:#f0faf7;border:1px solid #0e7c66;margin-bottom:20px">
+      <div style="font-size:22px;font-weight:800">Score: ${score} / ${total}</div>
+      <div style="color:#5b6472">${pct}%</div>
+    </div>`;
+
+    examQuestions.forEach((q, idx) => {
+      const chosen = userAnswers[idx];
+      const ok = chosen === q.a;
+      html += `<div style="margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid #e3e7ee">
+        <p style="font-weight:700;margin:0 0 8px">${idx + 1}. ${q.q}</p>`;
+      q.o.forEach((opt, oi) => {
+        let style = 'padding:8px 10px;border-radius:6px;margin-bottom:4px;';
+        let mark = '';
+        if (oi === q.a) { style += 'background:#e6f7ee;border:1px solid #0e7c66;'; mark = ' [correct]'; }
+        if (oi === chosen && !ok) { style += 'background:#fdecec;border:1px solid #d64545;'; mark = ' [your answer]'; }
+        html += `<div style="${style}">${opt}${mark}</div>`;
+      });
+      if (q.e) html += `<div style="font-size:14px;color:#5b6472;margin-top:6px"><b>Explanation:</b> ${q.e}</div>`;
+      if (q.l) {
+        html += `<div style="margin-top:8px"><a href="#" onclick="goToSection('${q.l}');return false;" style="color:#2f6fed;font-weight:700;text-decoration:none">Review: ${q.lt || 'section'}</a></div>`;
+      }
+      html += `</div>`;
+    });
+    document.getElementById('test-content').innerHTML = html;
+  }
+
+  document.getElementById('test-submit').style.display = 'none';
+  document.getElementById('test-timer').style.display = 'none';
+  document.getElementById('test-restart').style.display = 'block';
+  if (currentMode === 'exam') document.getElementById('send-block').style.display = 'block';
+}
+
+function sendToYandex() {
+  const nameInput = document.getElementById('student-name-input');
+  const groupInput = document.getElementById('student-group-input');
+  const statusEl = document.getElementById('send-status');
+  const btn = document.getElementById('yandex-submit-btn');
+
+  if (!nameInput.value.trim() || !groupInput.value.trim()) {
+    statusEl.textContent = 'Please enter your name and group.';
+    statusEl.style.color = '#d64545';
+    return;
+  }
+
+  const details = examQuestions.map((q, idx) => {
+    const chosen = userAnswers[idx];
+    const chosenText = chosen === undefined ? '—' : `${String.fromCharCode(65 + chosen)}. ${q.o[chosen]}`;
+    const stem = q.q.length > 55 ? q.q.substring(0, 55) + '…' : q.q;
+    return `Q${idx + 1} [bank #${q.bank}] ${stem} → chosen: ${chosenText}`;
+  }).join('\n');
+
+  const payload = {
+    name: nameInput.value.trim(),
+    group: groupInput.value.trim(),
+    module: 'Module ' + currentModule,
+    score: `${lastScore}/${lastTotal}`,
+    details: details
+  };
+
+  const GAS_URL = 'ВСТАВИТЬ_ССЫЛКУ_GOOGLE_ПОСЛЕ_НАСТРОЙКИ';
+
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  statusEl.textContent = '';
+
+  fetch(GAS_URL, {
+    method: 'POST',
+    mode: 'no-cors',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify(payload)
+  })
+  .then(() => {
+    statusEl.textContent = 'Result sent to teacher.';
+    statusEl.style.color = '#0e7c66';
+    btn.textContent = 'Sent';
+  })
+  .catch(() => {
+    statusEl.textContent = 'Error sending. Please try again.';
+    statusEl.style.color = '#d64545';
+    btn.disabled = false;
+    btn.textContent = 'Retry';
+  });
+}
+
+function closeTest() {
+  clearInterval(timerInterval);
+  timerInterval = null;
+  document.getElementById('test-overlay').style.display = 'none';
+  document.body.style.overflow = 'auto';
+}
+</script>
+</body>
+</html>
