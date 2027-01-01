@@ -65,7 +65,7 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 </div></div>
 
 <div class="chips">
-<a href="#top">Home</a><a href="#m1">M1 Foundations</a><a href="#m2">M2 Obstruction &amp; LUTS</a><a href="#m3">M3 Diagnosis</a><a href="#m4">M4 Differential</a><a href="#m5">M5 Medical</a><a href="#m6">M6 Surgical</a>
+<a href="#top">Home</a><a href="#m1">M1 Foundations</a><a href="#m2">M2 Obstruction &amp; LUTS</a><a href="#m3">M3 Diagnosis</a><a href="#m4">M4 Differential</a><a href="#m5">M5 Medical</a><a href="#m6">M6 Surgical</a><a href="#final-exam">Final Exam</a>
 </div>
 
 <div class="layout">
@@ -103,6 +103,7 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 <a href="#m6-turp">2. TURP and Enucleation</a>
 <a href="#m6-mist">3. MISTs</a>
 <a href="#m6-choice">4. Choosing the Procedure</a>
+<a href="#final-exam" style="margin-top:10px;font-weight:700">Final Comprehensive Exam</a>
 </aside>
 
 <main>
@@ -460,11 +461,19 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
   <button class="testbtn" onclick="openTest(event,'exam',6)" style="flex:1;background:#d64545">Exam Mode M6 (10 Q, 15 min)</button>
 </div>
 <div class="testnote">Open book · answers and explanations shown after submission in Practice mode</div>
-<div class="navrow"><a href="#m5">Back: Module 5</a><a href="#top">Contents</a></div>
+<div class="navrow"><a href="#m5">Back: Module 5</a><a href="#final-exam">Final Exam</a><a href="#top">Contents</a></div>
+
+<!-- ================= FINAL EXAM ================= -->
+<section id="final-exam">
+<h3 class="sec">Final Comprehensive Exam</h3>
+<div class="hook">20 random questions drawn across all 6 modules · 30 minutes · answers hidden after submission</div>
+<button class="testbtn" onclick="openTest(event,'final',0)">Start Final Comprehensive Exam (20 Q, 30 min)</button>
+<div class="testnote">Each student receives a different random set of questions · 3 from each module + 2 extra · one attempt · results sent to teacher</div>
+</section>
 
 <!-- ================= SUMMARY ================= -->
 <section id="summary">
-<h3 class="sec">Key Take-Home Points (Modules 1–6)</h3>
+<h3 class="sec">Key Take-Home Points (Course Summary)</h3>
 <ol class="ref">
 <li>BPH is a benign nodular hyperplasia of the transition zone; prostate cancer arises mainly in the peripheral zone.</li>
 <li>Testosterone is converted to DHT by 5-alpha-reductase; DHT drives prostatic hyperplasia.</li>
@@ -628,6 +637,19 @@ function getBank(moduleNum) {
   return M1_BANK;
 }
 
+function sampleFinalExam() {
+  const banks = [M1_BANK, M2_BANK, M3_BANK, M4_BANK, M5_BANK, M6_BANK];
+  const picked = [];
+  banks.forEach(bank => {
+    const shuffled = shuffleArray([...bank]);
+    picked.push(...shuffled.slice(0, 3));
+  });
+  const all = [...M1_BANK, ...M2_BANK, ...M3_BANK, ...M4_BANK, ...M5_BANK, ...M6_BANK];
+  const remaining = all.filter(q => !picked.includes(q));
+  picked.push(...shuffleArray(remaining).slice(0, 2));
+  return shuffleArray(picked);
+}
+
 let currentMode = 'practice';
 let currentModule = 1;
 let examQuestions = [];
@@ -648,7 +670,7 @@ function shuffleArray(arr) {
 function openTest(evt, mode, moduleNum) {
   if (evt) evt.preventDefault();
   currentMode = mode;
-  currentModule = moduleNum || 1;
+  currentModule = moduleNum || 0;
   userAnswers = {};
   submitted = false;
   clearInterval(timerInterval);
@@ -663,9 +685,19 @@ function openTest(evt, mode, moduleNum) {
   ybtn.disabled = false;
   ybtn.textContent = 'Send result to teacher';
 
-  const bank = getBank(currentModule);
-
-  if (mode === 'exam') {
+  if (mode === 'final') {
+    examQuestions = sampleFinalExam();
+    document.getElementById('test-title').textContent = 'Final Comprehensive Exam — 20 Random Questions';
+    document.getElementById('test-timer').style.display = 'block';
+    timeLeft = 1800;
+    updateTimer();
+    timerInterval = setInterval(() => {
+      timeLeft--;
+      updateTimer();
+      if (timeLeft <= 0) submitTest();
+    }, 1000);
+  } else if (mode === 'exam') {
+    const bank = getBank(currentModule);
     examQuestions = shuffleArray([...bank]).slice(0, 10);
     document.getElementById('test-title').textContent = 'Exam Mode M' + currentModule + ' — 10 Random Questions';
     document.getElementById('test-timer').style.display = 'block';
@@ -677,6 +709,7 @@ function openTest(evt, mode, moduleNum) {
       if (timeLeft <= 0) submitTest();
     }, 1000);
   } else {
+    const bank = getBank(currentModule);
     examQuestions = [...bank];
     document.getElementById('test-title').textContent = 'Practice Test ' + currentModule;
     document.getElementById('test-timer').style.display = 'none';
@@ -729,9 +762,10 @@ function submitTest() {
   lastScore = score;
   lastTotal = total;
 
-  if (currentMode === 'exam') {
+  if (currentMode === 'exam' || currentMode === 'final') {
+    const heading = currentMode === 'final' ? 'Final exam submitted' : 'Exam submitted';
     const html = `<div style="padding:24px;border-radius:10px;background:#f0faf7;border:1px solid #0e7c66;text-align:center">
-      <div style="font-size:22px;font-weight:800;margin-bottom:8px">Exam submitted</div>
+      <div style="font-size:22px;font-weight:800;margin-bottom:8px">${heading}</div>
       <div style="color:#5b6472">Answers are hidden. Enter your name and group below and send the result to your teacher.</div>
     </div>`;
     document.getElementById('test-content').innerHTML = html;
@@ -766,7 +800,7 @@ function submitTest() {
   document.getElementById('test-submit').style.display = 'none';
   document.getElementById('test-timer').style.display = 'none';
   document.getElementById('test-restart').style.display = 'block';
-  if (currentMode === 'exam') document.getElementById('send-block').style.display = 'block';
+  if (currentMode === 'exam' || currentMode === 'final') document.getElementById('send-block').style.display = 'block';
 }
 
 function sendToYandex() {
@@ -791,7 +825,7 @@ function sendToYandex() {
   const payload = {
     name: nameInput.value.trim(),
     group: groupInput.value.trim(),
-    module: 'Module ' + currentModule,
+    module: (currentMode === 'final') ? 'Final Comprehensive Exam' : ('Module ' + currentModule),
     score: `${lastScore}/${lastTotal}`,
     details: details
   };
