@@ -16,7 +16,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system
 .chips::-webkit-scrollbar{display:none!important}
 .chips a{display:inline-block!important;padding:8px 16px!important;border:1px solid var(--line)!important;border-radius:999px!important;font-size:14px!important;color:var(--ink)!important;text-decoration:none!important;margin-right:8px!important;background:#fff!important}
 .layout{max-width:1120px;margin:auto;display:grid;grid-template-columns:230px 1fr;gap:32px;padding:24px 16px}
-aside.map{position:sticky;top:70px;align-self:start;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+aside.map{position:sticky;top:70px;align-self:start;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;max-height:calc(100vh - 90px);overflow-y:auto;overflow-x:hidden}
 .map .mod{font-weight:700;margin-top:10px;color:var(--ink)}.map .mod:first-child{margin-top:0}
 .map a{display:block;padding:3px 8px;color:var(--mut);text-decoration:none;border-left:2px solid transparent;border-radius:4px}
 .map a:hover{color:var(--acc);background:#f0faf7}
@@ -467,7 +467,7 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 <section id="final-exam">
 <h3 class="sec">Final Comprehensive Exam</h3>
 <div class="hook">20 random questions drawn across all 6 modules · 30 minutes · answers hidden after submission</div>
-<button class="testbtn" onclick="openTest(event,'final',0)">Start Final Comprehensive Exam (20 Q, 30 min)</button>
+<button class="testbtn" onclick="openTest(event,'final',0)" style="background:#d64545">Start Final Comprehensive Exam (20 Q, 30 min)</button>
 <div class="testnote">Each student receives a different random set of questions · 3 from each module + 2 extra · one attempt · results sent to teacher</div>
 </section>
 
