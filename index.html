@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -38,6 +38,8 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 .testbtn{display:block;text-align:center;background:var(--acc);color:#fff;padding:14px;border-radius:10px;text-decoration:none;font-weight:700;margin:18px 0;border:none;cursor:pointer;width:100%;font-size:16px}
 .testbtn:hover{filter:brightness(1.1)}
 .testnote{text-align:center;color:var(--mut);font-size:13px;margin:-12px 0 18px}
+.navrow{display:flex;gap:10px;margin:26px 0 40px}
+.navrow a{flex:1;text-align:center;padding:10px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;background:#fff;font-size:14px}
 @media(max-width:900px){
   .layout{grid-template-columns:1fr;padding-top:0}
   aside.map{display:none}
@@ -63,7 +65,7 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 </div></div>
 
 <div class="chips">
-<a href="#top">Home</a><a href="#m1">M1 Foundations</a>
+<a href="#top">Home</a><a href="#m1">M1 Foundations</a><a href="#m2">M2 Obstruction &amp; LUTS</a>
 </div>
 
 <div class="layout">
@@ -75,7 +77,13 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 <a href="#m1-hormones">4. Hormonal Mechanisms</a>
 <a href="#m1-risk">5. Age &amp; Risk Factors</a>
 <a href="#m1-luts">6. BPH, Obstruction &amp; LUTS</a>
-<div class="mod" style="color:var(--mut);font-weight:500;margin-top:14px">Modules 2–6 will follow</div>
+<div class="mod"><a href="#m2">Module 2 · Obstruction, LUTS &amp; Assessment</a></div>
+<a href="#m2-obstruction">1. Bladder Outlet Obstruction</a>
+<a href="#m2-luts">2. Three Groups of LUTS</a>
+<a href="#m2-ipss">3. IPSS and Quality of Life</a>
+<a href="#m2-history">4. History and Medications</a>
+<a href="#m2-exam">5. Physical Exam and DRE</a>
+<div class="mod" style="color:var(--mut);font-weight:500;margin-top:14px">Modules 3–6 will follow</div>
 </aside>
 
 <main>
@@ -161,15 +169,98 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
   <button class="testbtn" onclick="openTest(event,'exam',1)" style="flex:1;background:#d64545">Exam Mode M1 (10 Q, 15 min)</button>
 </div>
 <div class="testnote">Open book · answers and explanations shown after submission in Practice mode</div>
+<div class="navrow"><a href="#top">Contents</a><a href="#m2">Next: Module 2</a></div>
+
+<div class="mhead" id="m2"><div class="num">MODULE 2</div><h2>Bladder Outlet Obstruction, LUTS, and Clinical Assessment</h2><p>Static and dynamic obstruction · Symptom groups · IPSS and QoL · History, medications, DRE</p></div>
+
+<section id="m2-obstruction">
+<h3 class="sec">1. Bladder Outlet Obstruction and Detrusor Response</h3>
+<div class="hook">Bladder outlet obstruction (BOO) is increased resistance to urine flow at the bladder outlet or urethra. In BPH it has two components: static obstruction from tissue bulk and dynamic obstruction from smooth muscle tone.</div>
+<div class="talk">
+<p>Static obstruction comes from the physical bulk of hyperplastic glandular and stromal tissue compressing the prostatic urethra and bladder neck. Dynamic obstruction comes from smooth muscle tone in the prostate stroma, bladder neck, and urethra, mediated largely by alpha-1 adrenergic receptors.</p>
+<p>These two components explain why symptoms can improve within days on an alpha-blocker before any change in prostate volume, whereas shrinking the gland with a 5-alpha-reductase inhibitor takes months.</p>
+<p>Long-standing obstruction forces the detrusor to generate higher pressures. Initially the bladder wall thickens and develops trabeculation and diverticula. Later, the bladder may become poorly contractile (detrusor underactivity) and fail to empty completely. Chronic retention, upper tract dilatation, and renal impairment can follow. Bladder damage present before treatment may not fully recover even after obstruction is relieved.</p>
+</div>
+<table>
+<tr><th>Component</th><th>Mechanism</th><th>Target of therapy</th></tr>
+<tr><td>Static</td><td>Hyperplastic tissue compressing the urethra</td><td>5-alpha-reductase inhibitors, surgery</td></tr>
+<tr><td>Dynamic</td><td>Smooth muscle tone in stroma and bladder neck</td><td>Alpha-blockers</td></tr>
+</table>
+<div class="miss">DON'T MISS THIS: Chronic obstruction causes detrusor hypertrophy and trabeculation, followed later by poor contractility and incomplete emptying.</div>
+</section>
+
+<section id="m2-luts">
+<h3 class="sec">2. Three Groups of Lower Urinary Tract Symptoms</h3>
+<div class="hook">Lower urinary tract symptoms (LUTS) are what the patient reports. They are divided into three groups. LUTS are not specific for BPH.</div>
+<div class="talk">
+<p>Storage (irritative) symptoms include daytime frequency, urgency, and nocturia. These may reflect detrusor overactivity or obstruction-induced bladder changes. Voiding (obstructive) symptoms include weak stream, intermittent stream, straining to void, and hesitancy. Post-void symptoms include sensation of incomplete emptying and terminal or post-micturition dribbling.</p>
+<p>Important practical rule: the same symptoms occur with detrusor overactivity, detrusor underactivity, urethral stricture, urinary tract infection, bladder stone, prostate cancer, and neurological disease. Symptoms alone cannot confirm obstruction.</p>
+</div>
+<table>
+<tr><th>Group</th><th>Typical symptoms</th></tr>
+<tr><td>Storage (irritative)</td><td>Frequency, urgency, nocturia</td></tr>
+<tr><td>Voiding (obstructive)</td><td>Weak or interrupted stream, straining, hesitancy</td></tr>
+<tr><td>Post-void</td><td>Incomplete emptying, terminal dribbling</td></tr>
+</table>
+<div class="miss">DON'T MISS THIS: LUTS can occur without obstruction, and obstruction can occur with few symptoms.</div>
+</section>
+
+<section id="m2-ipss">
+<h3 class="sec">3. IPSS and Quality of Life</h3>
+<div class="talk">
+<p>The International Prostate Symptom Score (IPSS) is a validated questionnaire of seven questions about incomplete emptying, frequency, intermittency, urgency, weak stream, straining, and nocturia. Each question is scored from 0 to 5, giving a total of 0–35.</p>
+<p>Severity bands: 0–7 mild, 8–19 moderate, 20–35 severe. A separate eighth question assesses quality of life (QoL), scored 0 to 6, from delighted to terrible. The QoL score is often the strongest driver of treatment decisions because it reflects how much the symptoms bother the patient.</p>
+<p>IPSS is used to quantify severity at baseline and to measure response to treatment. It does not establish the diagnosis of BPH or prove obstruction.</p>
+</div>
+<table>
+<tr><th>IPSS total score</th><th>Severity category</th></tr>
+<tr><td>0–7</td><td>Mild</td></tr>
+<tr><td>8–19</td><td>Moderate</td></tr>
+<tr><td>20–35</td><td>Severe</td></tr>
+</table>
+<div class="miss">DON'T MISS THIS: IPSS assesses symptom severity and bother; it does not confirm the diagnosis or prove obstruction.</div>
+</section>
+
+<section id="m2-history">
+<h3 class="sec">4. History and Medication Review</h3>
+<div class="talk">
+<p>A structured history includes duration and progression of symptoms, bother score, night-time urination count, fluid and alcohol intake, caffeine, constipation, previous urinary infections, history of retention or catheterisation, neurological disease, diabetes, and previous urological procedures.</p>
+<p>Always review all medications. Diuretics increase urine output and nocturia. Anticholinergics and opioids can impair detrusor contractility and cause retention. Sympathomimetics and decongestants can increase bladder neck tone. Calcium channel blockers and alpha-blockers for hypertension can cause hypotension or affect urinary control.</p>
+</div>
+<ul class="ref">
+<li><b>Diuretics:</b> worsen frequency and nocturia.</li>
+<li><b>Anticholinergics and opioids:</b> impair detrusor contractility, risk of retention.</li>
+<li><b>Sympathomimetics/decongestants:</b> increase bladder neck smooth muscle tone.</li>
+<li><b>Evening fluids, alcohol, caffeine:</b> contribute to nocturia.</li>
+</ul>
+<div class="miss">DON'T MISS THIS: Review every medication in a man with LUTS; some drugs worsen symptoms or precipitate retention.</div>
+</section>
+
+<section id="m2-exam">
+<h3 class="sec">5. Physical Examination and Digital Rectal Examination</h3>
+<div class="talk">
+<p>Examination includes general assessment, abdominal palpation for a distended bladder, and examination of the external genitalia to exclude phimosis, meatal stenosis, or urethral discharge.</p>
+<p>Digital rectal examination (DRE) assesses prostate size, consistency, symmetry, tenderness, and nodules. A hard, irregular, or nodular gland raises suspicion of prostate cancer and requires further evaluation with PSA and imaging or biopsy according to guidelines.</p>
+<p>Caveat: prostate size estimated by DRE correlates poorly with symptom severity and with the presence of obstruction. A normal-sized gland can cause severe obstruction because of high smooth muscle tone, and a very large gland can be asymptomatic. DRE cannot diagnose BPH by itself and cannot measure detrusor function.</p>
+</div>
+<div class="miss">DON'T MISS THIS: DRE is essential for detecting nodules, but prostate size felt on DRE correlates poorly with symptom severity and obstruction.</div>
+</section>
+
+<div style="display:flex;gap:12px;margin:18px 0">
+  <button class="testbtn" onclick="openTest(event,'practice',2)" style="flex:1">Take Practice Test 2</button>
+  <button class="testbtn" onclick="openTest(event,'exam',2)" style="flex:1;background:#d64545">Exam Mode M2 (10 Q, 15 min)</button>
+</div>
+<div class="testnote">Open book · answers and explanations shown after submission in Practice mode</div>
+<div class="navrow"><a href="#m1">Back: Module 1</a><a href="#top">Contents</a></div>
 
 <section id="summary">
-<h3 class="sec">Key Take-Home Points</h3>
+<h3 class="sec">Key Take-Home Points (Modules 1–2)</h3>
 <ol class="ref">
-<li>BPH is a benign nodular hyperplasia of glandular and stromal tissue.</li>
-<li>BPH arises in the transition zone; prostate cancer most often arises in the peripheral zone.</li>
-<li>Testosterone is converted to DHT by 5-alpha-reductase; DHT drives prostate growth.</li>
-<li>Obstruction has a static (tissue bulk) and a dynamic (smooth muscle tone) component.</li>
-<li>LUTS are a clinical syndrome and require assessment to identify the cause.</li>
+<li>BPH is a benign nodular hyperplasia of the transition zone; prostate cancer arises mainly in the peripheral zone.</li>
+<li>Testosterone is converted to DHT by 5-alpha-reductase; DHT drives prostatic hyperplasia.</li>
+<li>Obstruction has static (tissue bulk) and dynamic (smooth muscle tone) components; chronic obstruction damages the detrusor.</li>
+<li>LUTS are grouped into storage, voiding, and post-void symptoms, and are non-specific.</li>
+<li>IPSS (0–35) and QoL (0–6) quantify symptoms and bother; DRE detects nodules but does not predict obstruction.</li>
 </ol>
 </section>
 
@@ -185,7 +276,7 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 <div id="test-overlay" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(28,35,51,0.9);z-index:9999;overflow-y:auto;padding:20px">
   <div style="max-width:700px;margin:40px auto;background:#fff;border-radius:12px;padding:32px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.3)">
     <button onclick="closeTest()" style="position:absolute;top:16px;right:16px;background:none;border:none;font-size:24px;cursor:pointer;color:#5b6472">×</button>
-    <h2 id="test-title" style="margin:0 0 8px;font-size:22px;color:#1c2333">Practice Test 1</h2>
+    <h2 id="test-title" style="margin:0 0 8px;font-size:22px;color:#1c2333">Practice Test</h2>
     <div id="test-timer" style="font-size:18px;font-weight:700;color:#d64545;margin-bottom:20px;display:none">15:00</div>
     <div id="test-content"></div>
 
@@ -223,6 +314,29 @@ const M1_BANK = [
   {bank:15, q:"Which statement best summarizes the relationship between BPH and obstruction?", o:["BPH and obstruction are identical terms","BPH may be present without obstruction; obstruction has static and dynamic components","Obstruction occurs only when the prostate exceeds 100 mL","Obstruction occurs only in peripheral zone cancer"], a:1, e:"Enlarged tissue alone is not enough in every patient; smooth muscle tone, inflammation, and detrusor function also matter.", l:"#m1-luts", lt:"BPH, obstruction and LUTS"}
 ];
 
+const M2_BANK = [
+  {bank:16, q:"Which mechanism represents the static component of bladder outlet obstruction in BPH?", o:["Smooth muscle contraction in the bladder neck","Physical narrowing of the urethra by hyperplastic prostate tissue","Detrusor overactivity","Urethral stricture after catheterisation"], a:1, e:"Static obstruction is caused by tissue bulk compressing the prostatic urethra; dynamic obstruction is caused by smooth muscle tone.", l:"#m2-obstruction", lt:"Bladder outlet obstruction"},
+  {bank:17, q:"The dynamic component of obstruction in BPH is mainly mediated by:", o:["Alpha-1 adrenergic smooth muscle tone in the prostate and bladder neck","Peripheral zone adenocarcinoma","Bladder stone impaction","Increased creatinine clearance"], a:0, e:"Smooth muscle tone in the prostate stroma and bladder neck creates the dynamic component of obstruction.", l:"#m2-obstruction", lt:"Bladder outlet obstruction"},
+  {bank:18, q:"What detrusor change typically develops with long-standing bladder outlet obstruction?", o:["Immediate loss of detrusor smooth muscle without hypertrophy","Wall thickening, trabeculation, and later impaired contractility","Permanent increase in bladder capacity without wall change","Isolated mucosal inflammation only"], a:1, e:"Chronic obstruction causes detrusor hypertrophy and trabeculation, followed later by poor contractility and incomplete emptying.", l:"#m2-obstruction", lt:"Bladder outlet obstruction"},
+  {bank:19, q:"Nocturia belongs to which symptom group?", o:["Storage symptoms","Voiding symptoms","Post-void symptoms","Systemic symptoms"], a:0, e:"Storage symptoms include frequency, urgency, and nocturia.", l:"#m2-luts", lt:"Groups of LUTS"},
+  {bank:20, q:"A weak or interrupted urinary stream is classified as:", o:["Storage symptom","Voiding symptom","Post-void symptom","Irritative symptom only"], a:1, e:"Weak stream, intermittency, straining, and hesitancy are voiding symptoms.", l:"#m2-luts", lt:"Groups of LUTS"},
+  {bank:21, q:"Which pair represents post-void symptoms?", o:["Frequency and urgency","Straining and hesitancy","Incomplete emptying and dribbling","Nocturia and weak stream"], a:2, e:"Post-void symptoms include sensation of incomplete emptying and dribbling.", l:"#m2-luts", lt:"Groups of LUTS"},
+  {bank:22, q:"Which statement about the International Prostate Symptom Score (IPSS) is correct?", o:["It diagnoses BPH and proves obstruction","It contains seven symptom questions and a separate quality-of-life question","It measures prostate volume on ultrasound","It replaces urodynamic testing in all patients"], a:1, e:"IPSS has seven symptom questions (0-5 each) and a separate QoL question (0-6); it assesses severity and bother, not diagnosis.", l:"#m2-ipss", lt:"IPSS and QoL"},
+  {bank:23, q:"According to IPSS, a total score of 15 corresponds to:", o:["Mild symptoms","Moderate symptoms","Severe symptoms","Normal score"], a:1, e:"IPSS bands are 0-7 mild, 8-19 moderate, 20-35 severe.", l:"#m2-ipss", lt:"IPSS and QoL"},
+  {bank:24, q:"What is the main role of the separate quality-of-life (QoL) question in IPSS?", o:["To measure prostate volume","To estimate renal function","To assess how bothersome the symptoms are and guide treatment decisions","To detect bladder stones"], a:2, e:"QoL score (0-6) reflects patient bother and is often the key driver of treatment choice.", l:"#m2-ipss", lt:"IPSS and QoL"},
+  {bank:25, q:"Which medication class can worsen lower urinary tract symptoms by reducing bladder contractility?", o:["Loop diuretics","Anticholinergics","Alpha-1 blockers","5-alpha-reductase inhibitors"], a:1, e:"Anticholinergics and opioids can impair detrusor contractility and precipitate retention; diuretics worsen nocturia.", l:"#m2-history", lt:"History and medication review"},
+  {bank:26, q:"During history taking in a man with nocturia, which information is most relevant?", o:["Only serum PSA value","Fluid, alcohol, and caffeine intake before bedtime, diuretic use, and sleep disorders","Only prostate volume on MRI","Only family history of kidney stones"], a:1, e:"Nocturia is influenced by evening fluid intake, alcohol, caffeine, diuretics, and sleep disorders as well as bladder outlet obstruction.", l:"#m2-history", lt:"History and medication review"},
+  {bank:27, q:"What is the main limitation of digital rectal examination in BPH?", o:["It cannot detect prostate nodules","Prostate size felt on DRE correlates poorly with symptom severity and obstruction","It always requires general anaesthesia","It directly measures detrusor pressure"], a:1, e:"DRE assesses size, consistency, and nodules, but size does not reliably predict symptoms or obstruction; DRE cannot measure detrusor function.", l:"#m2-exam", lt:"Physical exam and DRE"},
+  {bank:28, q:"Which statement about lower urinary tract symptoms and bladder outlet obstruction is correct?", o:["Every man with LUTS has urodynamic obstruction","LUTS can occur without obstruction, and obstruction can occur with few symptoms","LUTS exclude detrusor overactivity","IPSS confirms obstruction"], a:1, e:"LUTS are non-specific; detrusor overactivity or underactivity can mimic obstruction, so symptoms do not prove obstruction.", l:"#m2-luts", lt:"Groups of LUTS"},
+  {bank:29, q:"Which set belongs to storage symptoms?", o:["Frequency, urgency, and nocturia","Weak stream, straining, and hesitancy","Incomplete emptying and dribbling","Retention and overflow incontinence only"], a:0, e:"Storage symptoms are frequency, urgency, and nocturia.", l:"#m2-luts", lt:"Groups of LUTS"},
+  {bank:30, q:"A 65-year-old man has an IPSS of 14 and a bothersome QoL score of 4. What is the next appropriate step?", o:["Immediate radical prostatectomy","Structured history, medication review, physical examination, DRE, and baseline investigations","Start chemotherapy","Reassure without further evaluation"], a:1, e:"Moderate symptoms with bother require full clinical assessment before selecting treatment.", l:"#m2-exam", lt:"Physical exam and DRE"}
+];
+
+function getBank(moduleNum) {
+  if (moduleNum === 2) return M2_BANK;
+  return M1_BANK;
+}
+
 let currentMode = 'practice';
 let currentModule = 1;
 let examQuestions = [];
@@ -258,9 +372,11 @@ function openTest(evt, mode, moduleNum) {
   ybtn.disabled = false;
   ybtn.textContent = 'Send result to teacher';
 
+  const bank = getBank(currentModule);
+
   if (mode === 'exam') {
-    examQuestions = shuffleArray([...M1_BANK]).slice(0, 10);
-    document.getElementById('test-title').textContent = 'Exam Mode M1 — 10 Random Questions';
+    examQuestions = shuffleArray([...bank]).slice(0, 10);
+    document.getElementById('test-title').textContent = 'Exam Mode M' + currentModule + ' — 10 Random Questions';
     document.getElementById('test-timer').style.display = 'block';
     timeLeft = 900;
     updateTimer();
@@ -270,8 +386,8 @@ function openTest(evt, mode, moduleNum) {
       if (timeLeft <= 0) submitTest();
     }, 1000);
   } else {
-    examQuestions = [...M1_BANK];
-    document.getElementById('test-title').textContent = 'Practice Test 1 — Foundations';
+    examQuestions = [...bank];
+    document.getElementById('test-title').textContent = 'Practice Test ' + currentModule;
     document.getElementById('test-timer').style.display = 'none';
   }
 
