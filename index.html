@@ -863,11 +863,22 @@ function sendToYandex() {
     return;
   }
 
-  const details = examQuestions.map((q, idx) => {
+    const wrongNums = examQuestions
+    .map((q, idx) => (userAnswers[idx] !== q.a) ? (idx + 1) : null)
+    .filter(n => n !== null);
+  const summary = wrongNums.length
+    ? `Wrong answers: Q${wrongNums.join(', Q')}`
+    : 'All answers correct';
+  const details = summary + '\n' + examQuestions.map((q, idx) => {
     const chosen = userAnswers[idx];
+    const ok = chosen === q.a;
+    const mark = chosen === undefined ? '⬜' : (ok ? '✅' : '❌');
     const chosenText = chosen === undefined ? '—' : `${String.fromCharCode(65 + chosen)}. ${q.o[chosen]}`;
+    const correctText = `${String.fromCharCode(65 + q.a)}. ${q.o[q.a]}`;
     const stem = q.q.length > 55 ? q.q.substring(0, 55) + '…' : q.q;
-    return `Q${idx + 1} [bank #${q.bank}] ${stem} → chosen: ${chosenText}`;
+    return ok
+      ? `${mark} Q${idx + 1} [bank #${q.bank}] ${stem} → chosen: ${chosenText}`
+      : `${mark} Q${idx + 1} [bank #${q.bank}] ${stem} → chosen: ${chosenText} | correct: ${correctText}`;
   }).join('\n');
 
   const payload = {
